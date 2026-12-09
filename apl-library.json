@@ -1,20 +1,20 @@
 {
-  "name": "squarify",
-  "package": "squarify",
-  "version": "1.0.0",
-  "title": "مكتبة squarify — مكتبة squarify للغة APL للغة APL",
-  "description": "مكتبة squarify للغة APL. كلمات عربية للغة APL تلف حزمة squarify.",
-  "entry": "squarify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "squarify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "squarify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-squarify"
+ "name": "squarify",
+ "package": "squarify",
+ "version": "1.0.0",
+ "title": "مكتبة squarify للغة APL",
+ "description": "مكتبة squarify للغة APL. كلمات عربية للغة APL تلف حزمة squarify.",
+ "entry": "squarify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "squarify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "squarify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-squarify"
 }
