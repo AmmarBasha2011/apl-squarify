@@ -3,7 +3,7 @@
  "package": "squarify",
  "version": "1.0.0",
  "title": "مكتبة squarify للغة APL",
- "description": "مكتبة squarify للغة APL. كلمات عربية للغة APL تلف حزمة squarify.",
+ "description": "تخطيط خرائط شجرية للمساحات بأسماء عربية: المستطيلات والأحجام.",
  "entry": "squarify_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
